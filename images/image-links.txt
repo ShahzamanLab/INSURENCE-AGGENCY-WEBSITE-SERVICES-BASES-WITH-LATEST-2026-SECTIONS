@@ -1,0 +1,18 @@
+All website images load from this folder.
+
+Original demo sources (for reference only; the website does not use these links):
+
+bento-auto.jpg
+  https://www.wp-templatekit.codeinsolution.com/policora/wp-content/uploads/sites/42/2026/11/bento-auto.jpg
+
+bento-home.jpg
+  https://www.wp-templatekit.codeinsolution.com/policora/wp-content/uploads/sites/42/2026/11/bento-home.jpg
+
+bento-life.jpg
+  https://www.wp-templatekit.codeinsolution.com/policora/wp-content/uploads/sites/42/2026/11/bento-life.jpg
+
+business-cafe.jpg
+  https://www.wp-templatekit.codeinsolution.com/policora/wp-content/uploads/sites/42/2026/11/business-cafe.jpg
+
+quote-advisor.jpg
+  https://www.wp-templatekit.codeinsolution.com/policora/wp-content/uploads/sites/42/2026/11/quote-advisor.jpg

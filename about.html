@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About us – Nexsure</title>
+<link rel="icon" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#121212;--lilac:#CBBDFF;--deep:#5B45C9;--soft:#E6DFFF;--text:#4F4D48;--ground:#EFEDE8;--rule:#D6D2CA}
+body{font:16px/1.55 Commissioner,sans-serif;background:var(--ground);color:var(--text)}
+h1,h2,h3,h4,strong,b,dd,summary{color:var(--ink)}h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:800}
+h1{font-size:clamp(44px,5.4vw,74px)}h2{font-size:clamp(32px,4.2vw,54px);max-width:16em;margin-bottom:12px}h3{font-size:20px}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none}img{max-width:100%;display:block}small{font-size:13px;display:block}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.wrap{width:min(1280px,100% - 32px);margin-inline:auto}section{margin-block:clamp(64px,9vw,128px)}main>.hero{margin-top:0}
+.box{border-radius:24px;padding:28px}.white,.card{background:#fff}.lilac{background:var(--lilac)}.soft{background:var(--soft)}.dark{background:var(--ink);color:#B9B6AF}
+.dark :is(h2,h3,h4,strong,b,a){color:#fff}mark{background:var(--lilac);border-radius:10px;padding:0 8px}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:0;border-radius:12px;padding:14px 22px;font:700 15px Commissioner,sans-serif;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.dark .btn.light,.btn.light{background:var(--lilac);color:var(--ink)}
+.more{font-weight:700;color:var(--ink);border-bottom:2px solid;white-space:nowrap}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}.side{max-width:360px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;position:relative;z-index:5}
+.logo img{height:28px;width:auto}nav>ul{display:flex;background:#fff;border-radius:14px;padding:5px}
+nav a,nav button{display:block;background:none;border:0;font:600 14px Commissioner,sans-serif;color:var(--ink);padding:9px 12px;border-radius:9px;cursor:pointer;width:100%;text-align:left}
+nav a:hover,nav button:hover{background:var(--soft)}.drop{position:relative}
+.drop ul{display:none;position:absolute;top:100%;left:0;min-width:210px;background:#fff;padding:8px;border-radius:14px;box-shadow:0 16px 40px #1212122e}
+.drop.open ul{display:block}@media(hover:hover){.drop:hover ul{display:block}}
+.cta{display:flex;align-items:center;gap:18px;text-align:right}#burger{display:none;font-size:24px;background:#fff;border:0;border-radius:10px;padding:4px 12px}
+.hero{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px}
+.intro{grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:24px}.row{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.tile{position:relative;border-radius:24px;overflow:hidden;background:var(--rule)}.tile.life{grid-column:2/4;grid-row:2}
+.hero .count{grid-column:auto}.tile img,.person>img,figure img,.biz>img{width:100%;height:100%;object-fit:cover}
+.tile img{transition:transform .5s}.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:14px;padding:10px 18px}
+@media(min-width:901px){.hero{grid-template-columns:208fr 102fr 33fr 67fr}.tile.auto{grid-column:3/5}.tile.life{grid-column:2/4}.hero .count{grid-column:4;grid-row:2;min-width:0}}
+.count{display:flex;flex-direction:column;justify-content:flex-end;padding:20px}.count strong{font-size:56px;line-height:1.2}.dark.count strong{color:var(--lilac)}
+.g3,.g4,.plans,.biz,.reviews,.faq,.fields,.cover,.quote,.cols{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr);gap:28px}
+.stats{border-top:2px solid var(--ink);padding-top:20px;margin-bottom:32px}strong{display:block;font-size:42px;letter-spacing:-.03em}
+.person>img{height:420px;border-radius:24px}.person .card{margin:-70px 10px 0;position:relative}.card{border-radius:18px;padding:18px;box-shadow:0 12px 30px #1212121a}
+dl{display:flex;gap:24px;margin:12px 0}dt{font-size:13px}dd{font-weight:600}
+.plans{grid-template-columns:1.4fr 1fr;margin-bottom:14px}.plans .big{grid-row:span 2;display:flex;flex-direction:column}.plans .big strong{font-size:120px;margin-top:auto}
+.plans ul{border-top:1px solid #8885;margin:14px 0;padding-top:12px}.plans li::before{content:"● ";color:var(--deep)}.dark li::before{color:var(--lilac)!important}
+em{float:right;margin-top:-22px;background:var(--lilac);color:var(--ink);font:700 12px Commissioner,sans-serif;border-radius:20px;padding:4px 10px}
+.cover{grid-template-columns:1fr 1fr;border-block:1px solid var(--rule);margin-bottom:16px}.cover>div{padding:20px 0}.cover .no{border-left:2px solid var(--ink);padding-left:28px}.no h2{color:var(--deep)}
+.cover li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--rule);color:var(--ink)}.cover li::before{content:"✓"}.no li::before{content:"✕";color:var(--deep)}.cover li{justify-content:start}.cover li small{margin-left:auto}
+.phone{display:block;font-size:clamp(26px,3vw,42px);font-weight:800}.dark p .phone{color:var(--lilac)}
+ol.g4{counter-reset:s;border-top:1px solid #34332F}ol li{counter-increment:s;padding-top:18px}ol li::before{content:"0" counter(s);color:var(--lilac);font-weight:700}
+.biz{grid-template-columns:1.4fr 1fr 1fr}.biz>img{grid-row:span 2;border-radius:24px;min-height:0}.biz h3{margin-top:20px}.staff b{display:block;margin-top:40px}
+.quote{grid-template-columns:2fr 3fr}figure{position:relative;border-radius:24px;overflow:hidden;min-height:420px}figure img{position:absolute}figcaption{position:absolute;inset:auto 12px 12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 24px}.chips span{background:var(--ground);border-radius:20px;padding:6px 12px;font-size:13px}
+.fields{grid-template-columns:1fr 1fr;margin-bottom:18px}label{font-size:13px;font-weight:700;color:var(--ink)}.full{grid-column:1/-1}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:13px;border:1px solid var(--rule);border-radius:12px;background:var(--ground);font:400 15px Commissioner,sans-serif;color:var(--ink)}
+.reviews{grid-template-columns:1.4fr 1fr}.reviews .big{grid-row:span 2}.reviews .big p{font-size:clamp(28px,3.4vw,46px);font-weight:800;line-height:1.1;color:var(--ink)}
+.who{display:flex;gap:12px;align-items:center;margin-top:20px}.who img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.ask{min-width:min(360px,100%)}.ask .btn{margin-top:8px}.faq{grid-template-columns:1fr 1fr;align-items:start}
+details{background:#fff;border-radius:16px;padding:18px 20px}summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";background:var(--lilac);border-radius:50%;min-width:26px;height:26px;text-align:center}[open] summary::after{content:"−"}details p{margin-top:10px}
+.posts img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:20px;margin-bottom:14px}.posts h3{margin-top:6px}
+.site{margin-bottom:16px;padding:clamp(24px,4vw,52px)}.site h2 span{color:var(--lilac)}.cols{grid-template-columns:2fr repeat(4,1fr);border-top:1px solid #34332F;padding-top:32px;margin-bottom:24px}.cols>div>a{display:block;font-size:14px;padding:4px 0}.cols h4{margin-bottom:8px}.cols .logo img{margin-bottom:14px}.site .head:last-child{margin:16px 0 0}
+@media(max-width:1100px){#burger{display:block}nav,.cta{display:none}header{flex-wrap:wrap}header.open nav,header.open .cta{display:flex;width:100%}header.open nav>ul{flex-direction:column;width:100%}.drop ul{position:static;box-shadow:none}.cta{justify-content:space-between;text-align:left}}
+@media(max-width:900px){.hero{grid-template-columns:1fr 1fr;grid-template-rows:auto}.intro{grid-column:1/-1;grid-row:auto;min-height:380px}.tile,.hero .count{min-height:220px}.tile.life{grid-column:auto;grid-row:auto}.g3,.plans,.quote,.reviews,.faq,.biz{grid-template-columns:1fr}.plans .big,.reviews .big,.biz>img{grid-row:auto}.g4,.cols{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cover,.fields,.g4{grid-template-columns:1fr}.cover .no{border:0;padding-left:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+:root{--ink:#17132B;--lilac:#C9BAFF;--deep:#5438DC;--soft:#E9E3FF;--text:#565267;--ground:#F3F1F8;--rule:#DCD8E8;--shadow:0 2px 4px #17132b0a,0 18px 40px -18px #17132b33}
+html{scroll-behavior:smooth}body{-webkit-font-smoothing:antialiased;line-height:1.65;overflow-x:clip}
+h1{font-size:clamp(42px,5.2vw,72px);line-height:1.02}h2{font-size:clamp(32px,3.8vw,50px);text-wrap:balance}h1,h3,p{text-wrap:pretty}
+section{margin-block:clamp(72px,8vw,112px)}.head{align-items:flex-end}
+.dark{background:radial-gradient(120% 140% at 100% 0,#3A2C7E,#17132B 55%);color:#C5C1D8}
+.lilac{background:linear-gradient(145deg,#DDD3FF,#BBA8FF)}.white,.card,details{box-shadow:var(--shadow)}
+.btn{background:linear-gradient(135deg,#6A4BF0,#3D27B8);box-shadow:0 10px 24px -10px #5438dc}.btn.light{background:#C9BAFF}
+header{position:sticky;top:10px;z-index:20;padding:10px 14px;margin-block:10px 16px;border-radius:20px;transition:.3s}
+header.stuck{background:#ffffffd9;backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.intro{position:relative;overflow:hidden;perspective:900px}.intro>*{position:relative}
+.pass{position:absolute!important;right:24px;top:58px;width:200px;transform-style:preserve-3d;animation:float 6s ease-in-out infinite}
+.pass div{background:linear-gradient(135deg,#5438DC,#17132B);color:#fff;border-radius:18px;padding:18px;box-shadow:0 30px 40px -20px #17132b99;transform:rotateY(-22deg) rotateX(12deg)}
+.pass b{display:block;color:#fff;font-size:20px;margin:12px 0 2px}.pass span{font-size:12px;opacity:.8}
+@keyframes float{50%{translate:0 -12px}}
+.hero h1{margin-top:auto;padding-top:96px}
+.tile,.person,.plans article,.biz .box,.posts a,.reviews blockquote{transition:transform .25s,box-shadow .25s,opacity .7s,translate .7s;transform-style:preserve-3d}
+.tile:hover,.plans article:hover,.biz .box:hover{box-shadow:0 30px 50px -22px #17132b66}
+.tile span,.person .card{transform:translateZ(36px)}.tile span{backdrop-filter:blur(8px);background:#fffffff0}
+.person>img,.biz>img,.posts img{object-position:center top}
+.plans .big{position:relative}em{float:none;position:absolute;right:24px;top:28px;margin:0}
+.big strong{background:linear-gradient(100deg,#fff,#C9BAFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+ol.g4{border:0;gap:14px}ol li{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:18px;padding:22px;transition:.3s}ol li:hover{background:#ffffff1f;translate:0 -6px}
+input,select,textarea{transition:.2s}input:focus,select:focus,textarea:focus{background:#fff;border-color:var(--deep);box-shadow:0 0 0 4px #5438dc22;outline:0}
+.ask{padding:24px 28px}section>.head:has(.ask){align-items:center}
+.js .reveal{opacity:0;translate:0 36px}.js .reveal.in{opacity:1;translate:0 0}
+@media(max-width:1100px){header.open{background:#fff;max-height:calc(100vh - 20px);overflow:auto}}
+@media(max-width:900px){.cols>div:first-child{grid-column:1/-1}.pass{width:160px;right:16px}.hero h1{padding-top:130px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pass{animation:none}}
+
+section,[id]{scroll-margin-top:100px}.brand{font-size:28px;font-weight:800;color:var(--ink)}.site .brand{color:#fff}
+.hero .tile.biz4{grid-column:4;grid-row:2}.intro h1{font-size:clamp(38px,4.4vw,60px)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.svc article{display:flex;flex-direction:column;gap:12px;padding:16px;transition:transform .25s,opacity .7s,translate .7s}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}.svc ul{border-top:1px solid var(--rule);padding-top:10px;font-size:14px}.svc li::before{content:"✓ ";color:var(--deep)}.svc .btn{margin-top:auto;text-align:center;padding-inline:8px;font-size:14px}
+.talk{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px;padding:clamp(28px,5vw,64px)}
+.brands{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.brands li{display:grid;place-items:center;text-align:center;font-weight:800;font-size:19px;color:var(--ink)}
+.talk .phone{color:var(--ink)}
+.note{margin-top:18px;font-size:14px}.legal{border-top:1px solid #ffffff2b;padding-top:24px;margin-bottom:20px;font-size:13px}.legal p{margin-bottom:10px}
+.callbar{display:none}
+@media(max-width:900px){.hero .tile.biz4{grid-column:auto;grid-row:auto}.svc{grid-template-columns:1fr 1fr}.brands{grid-template-columns:1fr 1fr}.quote figure{min-height:320px}}
+@media(max-width:700px){.svc{grid-template-columns:1fr}.callbar{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;text-align:center}body{padding-bottom:80px}}
+
+nav a.on{background:var(--soft)}.banner{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:end;padding:clamp(28px,4vw,52px);margin-top:0!important}.banner h1{margin-top:12px;line-height:1.18;font-size:clamp(36px,4.2vw,58px)}.banner small a{text-decoration:underline}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.split>img{width:100%;height:100%;min-height:320px;max-height:520px;object-fit:cover;border-radius:24px}.split>div{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:clamp(28px,4vw,48px)}
+.split:nth-of-type(even)>img{order:2}.split h2{font-size:clamp(30px,3.2vw,44px)}.split li::before{content:"✓ ";color:var(--deep)}
+.g3 .box{padding:24px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.facts div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--rule)}.facts dd{text-align:right}
+@media(max-width:900px){.banner,.split,.facts{grid-template-columns:1fr}.split:nth-of-type(even)>img{order:0}}
+
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px;border-top:1px solid #ffffff2b;padding:28px 0}.fcols div>a:not(.brand){display:block;padding:5px 0;font-size:14px}.fcols a:hover{text-decoration:underline}.fcols h4{margin-bottom:8px}
+.doc{max-width:860px;margin-inline:auto}.doc h2{font-size:24px;margin:28px 0 8px}.doc h2:first-child{margin-top:0}.doc p{margin-bottom:10px}
+@media(max-width:800px){.fcols{grid-template-columns:1fr 1fr}.fcols>div:first-child{grid-column:1/-1}}
+@media(max-width:480px){.fcols{grid-template-columns:1fr}}
+.brand img{height:54px;width:auto}.fcols .brand img{height:56px;margin-bottom:10px}
+@media(max-width:1280px){.brand img{height:42px}}
+@media(max-width:700px){.wrap{width:calc(100% - 24px)}.box{padding:20px}.site{padding:22px}section{margin-block:56px}.g4,.facts{grid-template-columns:1fr}.facts div{flex-wrap:wrap}.btn{min-height:48px;text-align:center}.site .head .btn,.row .btn,.banner .btn,.talk .btn{width:100%}nav a{padding:13px 12px;font-size:16px}#burger{min-width:48px;min-height:48px}.fcols div>a:not(.brand){padding:10px 0}h1,h2,h3,p,a{overflow-wrap:break-word}.doc h2{font-size:20px}.intro{min-height:0}.intro .pass{display:none}.hero h1{padding-top:8px;font-size:36px}.cover li{flex-wrap:wrap}.split>img{min-height:220px;max-height:280px}}
+@media(max-width:400px){.hero{grid-template-columns:1fr}.hero .tile{grid-column:auto;min-height:190px}.brands{grid-template-columns:1fr}.brand img{height:36px}}
+</style>
+</head>
+<body>
+<a id="top"></a><header class="wrap"><a href="index.html" class="brand"><img src="images/logo.png" alt="Nexsure LLC Insurance Services"></a><button id="burger" aria-label="Menu" aria-expanded="false">☰</button><nav><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a class="on" aria-current="page" href="about.html">About us</a></li><li><a href="contact.html">Contact us</a></li><li><a href="index.html#carriers">Carriers</a></li><li><a href="index.html#faq">FAQ</a></li></ul></nav><div class="cta"><p><small>Talk to an agent</small><a href="tel:+18882790132"><b>+1 (888) 279-0132</b></a></p><a class="btn" href="tel:+18882790132">Call now</a></div></header>
+<main class="wrap"><section class="banner box white"><div><small><a href="index.html">Home</a> / About us</small><h1>An independent agency. <mark>A real conversation.</mark></h1></div><div><p>Nexsure LLC is an independent insurance agency. We are not an insurance company.</p><br><a class="btn" href="tel:+18882790132">Call +1 (888) 279-0132</a></div></section>
+<section class="split"><div class="box lilac"><h2>We start by listening</h2><p>Insurance is easier to sort out when you can ask questions. Tell us what you drive, where you live or what your business does, and we will explain the options available to you.</p><a class="btn" href="tel:+18882790132">Talk to us</a></div><img src="images/business-cafe.jpg" alt="Business Insurance"></section>
+<section><div class="head"><div><h2>What you can expect on a call</h2></div></div><div class="g3"><article class="box white"><h3>Plain questions</h3><p>We ask only what is needed to look for a quote.</p></article><article class="box white"><h3>Clear explanations</h3><p>We go through limits, deductibles and what is not covered.</p></article><article class="box white"><h3>Your decision</h3><p>Cover starts only when the issuing carrier confirms it in writing.</p></article></div></section>
+<section class="box white"><h2>Nexsure at a glance</h2><dl class="facts"><div><dt>Legal name</dt><dd>Nexsure LLC</dd></div><div><dt>Business type</dt><dd>Independent insurance agency</dd></div><div><dt>Services</dt><dd>Auto, home, renters, business</dd></div><div><dt>Quotes</dt><dd>By phone</dd></div><div><dt>Phone</dt><dd>+1 (888) 279-0132</dd></div></dl></section>
+<section id="carriers"><div class="head"><div><h2>Carriers you may be comparing</h2><p>Which carriers and products are available depends on your state and eligibility.</p></div></div><ul class="brands"><li class="box white">Bristol West</li><li class="box white">GEICO</li><li class="box white">Nationwide</li><li class="box white">American Family Insurance</li><li class="box white">Farmers Insurance</li></ul><p class="note"><b>Disclaimer:</b> Nexsure LLC is not owned by, affiliated with, sponsored by or endorsed by any carrier named here. We are not their customer service. For claims, billing or changes to an existing policy, contact your carrier directly. All names and trademarks belong to their owners.</p></section>
+<section class="dark box"><div class="head"><div><h2>Ready to talk?</h2><p>Call and tell us what you want to protect. Ask about combining policies, where available.</p></div><a class="btn light" href="tel:+18882790132">Call +1 (888) 279-0132</a></div></section>
+</main><footer class="site dark box wrap"><div class="head"><div><h2>Need a quote?<br><span>Call us.</span></h2></div><a class="btn light" href="tel:+18882790132">Call +1 (888) 279-0132</a></div><div class="fcols"><div><a class="brand" href="index.html"><img src="images/logo-white.png" alt="Nexsure LLC Insurance Services"></a><p>Nexsure LLC, independent insurance agency</p><p><a href="tel:+18882790132"><b>+1 (888) 279-0132</b></a></p></div><div><h4>Company</h4><a href="index.html">Home</a><a href="about.html">About us</a><a href="services.html">Services</a><a href="contact.html">Contact us</a></div><div><h4>Services</h4><a href="services.html#auto">Auto insurance</a><a href="services.html#home">Home insurance</a><a href="services.html#renters">Renters insurance</a><a href="services.html#business">Business insurance</a></div><div><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms and Conditions</a><a href="refund-policy.html">Refund and Return Policy</a></div></div><div class="legal"><p><b>Nexsure LLC</b> is an independent insurance agency. We are not an insurance company, and we are not owned by, affiliated with, sponsored by or endorsed by any insurance carrier or brand mentioned on this website, including Bristol West, GEICO, Nationwide, American Family and Farmers Insurance. All company names, brand names and trademarks are the property of their respective owners and are used for identification and comparison purposes only.</p><p>Coverage, quotes, rates, discounts and eligibility vary by carrier, state and individual circumstances and are subject to underwriting approval. Information on this website is for general informational purposes only. It is not a quote, offer, binder or contract of insurance, and coverage is not in effect until it is confirmed in writing by the issuing carrier.</p></div><small>© 2026 Nexsure LLC. All rights reserved.</small></footer>
+<a class="btn callbar" href="tel:+18882790132">Call +1 (888) 279-0132</a>
+<script>
+const hd=document.querySelector('header'),bg=document.getElementById('burger');
+bg.onclick=()=>bg.setAttribute('aria-expanded',hd.classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>hd.classList.remove('open'));
+const st=()=>hd.classList.toggle('stuck',scrollY>20);addEventListener('scroll',st,{passive:true});st();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver'in window){
+ document.documentElement.classList.add('js');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+ document.querySelectorAll('main>section:not(.hero):not(.split)>*,.split>*,.hero>*,.site').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+ if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.tile,.svc article,.intro').forEach(el=>{
+  el.onpointermove=e=>{const r=el.getBoundingClientRect(),d=el.classList.contains('intro')?3:7;el.style.transform=`perspective(900px) rotateX(${(.5-(e.clientY-r.top)/r.height)*d}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*d}deg)`};
+  el.onpointerleave=()=>el.style.transform=''});
+}
+</script>
+</body>
+</html>

@@ -4,13 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-WBJ87N3W"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18635069625"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'GTM-WBJ87N3W');
   gtag('config', 'AW-18635069625');
+</script>
+<script>
+  // Google Ads "Contact" conversion: fires when any call button is clicked
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('a[href^="tel:"]')) {
+      gtag('event', 'conversion', {'send_to': 'AW-18635069625/jkpfCNXijs0dELmx8rVF'});
+    }
+  });
 </script>
 <title>About us – Nexsure</title>
 <link rel="icon" href="images/favicon.png">

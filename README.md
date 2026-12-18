@@ -31,7 +31,7 @@ On Windows, double-click `download-photos.bat`. If that fails, open each link be
 Use the demo photos only if your template license allows it. Otherwise use your own or licensed stock photos, ideally at least 1200 pixels wide.
 
 ## Change the phone number
-In every `.html` file, replace both `+1 (888) 279-0132` (shown text) and `+18882790132` (call link).
+In every `.html` file, replace both `+1 (888) 279-0236` (shown text) and `+18882790236` (call link).
 
 ## Before running ads
 - Have a lawyer review the three policy pages.
